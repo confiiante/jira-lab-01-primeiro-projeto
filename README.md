@@ -23,10 +23,10 @@ Criar um site Atlassian gratuito e um projeto Kanban no Jira. Criar work items, 
 
 | Evidência | Arquivo |
 |---|---|
-| Quadro Kanban | `prints/Quadro-Kanbam` |
-| Subtarefas | `prints/Subtarefas.png` |
-| Vínculo entre itens | `prints/Link-Blocked.png` |
-| Histórico de movimentação | `prints/Histórico.png` |
+| Quadro Kanban | `prints/Quadro-Kanbam.PNG` |
+| Subtarefas | `prints/Subtarefas.PNG` |
+| Vínculo entre itens | `prints/Link-Blocked.PNG` |
+| Histórico de movimentação | `prints/Histórico.PNG` |
 
 ## O que aprendi
 
