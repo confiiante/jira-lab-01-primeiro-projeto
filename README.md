@@ -8,7 +8,7 @@ Criar um site Atlassian gratuito e um projeto Kanban no Jira. Criar work items, 
 
 ## Arquitetura
 
-![Arquitetura](prints/arquitetura.png)
+![Arquitetura](prints/Arquitetura.png)
 
 ## O que eu fiz
 
